@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>TJS homepage mockup</title>
+<meta name="claude:search" content="A homepage design mockup for an orthopaedic surgeon's practice in a calm, modern premium style: full-bleed swimmer hero, a statement that darkens as you scroll, a registry chart that draws itself, a dark heritage profile band, an editorial team photo, a coastal knee band and a warm closing band. A website concept or redesign direction with scroll animations.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, warm, confident; a specialist practice with the polish of a modern premium health brand
+   IDEA: a blend: Neko's hero, statement and closing band; Welbeck's clinical results; C. Hoare's heritage colour field; Aman's editorial captions; Lanserhof's full-bleed place band; Fortius's next steps
+   PICTURE: practice swimmer photo, Prof Khan portrait, team photo, WA coast, real Figure 34 registry chart
+   COLOUR and TYPE: ivory and sand, deep ink, heritage green-black, TJS bronze; Newsreader display throughout, IBM Plex Sans text
+   LAYOUT: 1320px content, full-width bands, rounded 22px images, pill buttons; motion on scroll, all off for reduced motion */
+:root{color-scheme:light;--bg:#fbf9f5;--sand:#f3ead8;--mist:#eef1ef;--ink:#23272a;--mute:#5d625f;--soft:#8d918d;--bronze:#8b7847;--bronze-d:#6f5f36;--heritage:#1f2b28;--night:#1c2427;--line:#e4ddd0}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "IBM Plex Sans",system-ui,sans-serif;letter-spacing:-.1px;overflow-x:clip}
+img{display:block;max-width:100%}a{color:inherit}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:400;letter-spacing:-.022em;margin:0;text-wrap:balance}
+.wrap{max-width:1320px;margin:0 auto;padding:0 40px}
+@media(max-width:700px){.wrap{padding:0 20px}}
+@media(min-width:1700px){.wrap{max-width:1520px}body{font-size:18px}.hero .copy{padding-bottom:72px}.hero p.lead{font-size:18.5px}}
+.note{transition:opacity .4s,transform .4s}.note.away{opacity:0;transform:translateY(12px);pointer-events:none}
+.note{position:fixed;left:16px;bottom:16px;z-index:20;max-width:min(560px,calc(100vw - 32px));background:rgba(28,36,39,.92);color:#e9e4da;font-size:12.5px;line-height:1.4;padding:9px 14px;border-radius:12px;backdrop-filter:blur(6px)}.note a{color:#e2c98f}
+.label{display:flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:40px}
+.label::after{content:"";flex:1;height:1px;background:currentColor;opacity:.45}
+.label i{width:10px;height:10px;border-radius:3px;background:currentColor}
+/* buttons */
+.pill{display:inline-flex;align-items:center;gap:10px;border-radius:4px;padding:13px 22px;font-size:14.5px;font-weight:500;text-decoration:none;white-space:nowrap;transition:background .2s,transform .2s}
+.pill.light:hover{background:#fff}.pill.ghost:hover{border-color:var(--ink)}
+.pill svg,.sq svg,.go svg{width:16px;height:16px}
+.pill.dark{background:var(--bronze);color:#fff}.pill.dark:hover{background:var(--bronze-d)}
+.pill.light{background:#fffdf9;color:var(--ink)}
+.pill.glass{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.45);backdrop-filter:blur(6px)}
+.pill.ghost{border:1px solid rgba(35,39,42,.25);color:var(--ink)}
+.sq{display:inline-flex;align-items:center;gap:14px;text-decoration:none;font-size:14.5px;font-weight:500}
+.sq i{width:40px;height:40px;border-radius:10px;background:var(--ink);color:#fff;display:grid;place-items:center;transition:transform .25s}
+.sq:hover i{transform:translateX(3px)}
+.ul{font-size:14.5px;font-weight:500;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-offset:3px;border-radius:6px}
+/* nav */
+.nav{position:fixed;inset:0 0 auto;z-index:10;padding:22px 0;transition:background .35s,padding .35s,box-shadow .35s}
+.nav.solid{background:rgba(251,249,245,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding:12px 0;box-shadow:0 1px 0 rgba(35,39,42,.08)}
+.nav .wrap{display:flex;align-items:center;gap:24px;max-width:1760px;padding:0 clamp(20px,4vw,64px)}
+.logo{display:block;text-decoration:none;flex:none}.logo img{height:58px;width:auto;transition:height .35s}.nav.solid .logo img{height:46px}
+@media(max-width:700px){.logo img,.nav.solid .logo img{height:40px}}
+.mark{width:44px;height:44px;border-radius:11px;background:#fffdf9;display:grid;place-items:center}.mark img{width:30px;height:auto}
+.wm{font-family:Newsreader,Georgia,serif;font-size:19px;line-height:1.1;letter-spacing:.01em;white-space:nowrap}.wm small{display:block;font-family:"IBM Plex Sans",sans-serif;font-size:11.5px;letter-spacing:.02em;opacity:.75}
+.links{display:flex;gap:26px;margin:0 auto;font-size:14.5px}
+.pill.phone{border:1px solid #1d1f21;color:#f5efe4;background:#1d1f21;font-variant-numeric:tabular-nums}.pill.phone:hover{background:#34383b;border-color:#34383b}.pill.phone svg{width:15px;height:15px}
+.menu{display:none;margin-left:auto;align-items:center;gap:8px;border:1px solid rgba(35,39,42,.25);background:rgba(255,253,249,.7);border-radius:999px;padding:10px 16px;font:500 13.5px "IBM Plex Sans",sans-serif;color:var(--ink);cursor:pointer}
+.menu i{display:block;width:14px;height:1.5px;background:currentColor;box-shadow:0 -4px 0 currentColor,0 4px 0 currentColor}
+.drop{display:none}
+.nav.open .drop{display:flex;flex-direction:column;position:absolute;left:16px;right:16px;top:100%;margin-top:8px;background:#fffdf9;border-radius:18px;padding:10px 22px;box-shadow:0 24px 50px -20px rgba(30,30,20,.35)}
+.drop a{padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none;font-family:Newsreader,Georgia,serif;font-size:21px}.drop a:last-child{border:0}
+.links a{text-decoration:none;opacity:.9}.links a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:1240px){.links{display:none}.menu{display:inline-flex}}
+@media(max-width:560px){.nav .pill.phone{display:none}}
+/* hero */
+.hero-shell{padding:0}
+.hero{position:relative;height:min(100vh,1200px);min-height:700px;overflow:hidden;background:#59656a;color:#fff}
+.hero .bg{position:absolute;inset:0;background:url(img/hero-swimmer.jpg) 60% 60%/cover no-repeat;transform-origin:60% 60%;will-change:transform}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,26,29,0) 40%,rgba(20,26,29,.4) 66%,rgba(20,26,29,.72) 100%);pointer-events:none}
+.hero .copy{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;text-align:center;max-width:1240px;margin:0 auto;padding:0 40px calc(var(--fb) + var(--fh) + var(--fg))}
+.hero{--fb:clamp(30px,4.5vh,48px);--fh:50px;--fg:clamp(40px,7vh,76px)}
+.hero h1{font-size:clamp(38px,4.3vw,66px);line-height:1.04;color:#f5efe4;text-shadow:0 1px 30px rgba(0,0,0,.25);margin:0}
+.hero h1 .l{display:block}
+.hero .bot{display:flex;flex-direction:column;align-items:center;padding-top:clamp(26px,3.2vh,36px)}
+.hero .cta .pill{padding:17px 32px;font-size:16px}
+.hero p.lead{font-size:16px;line-height:1.5;color:rgba(235,232,226,.72);text-shadow:0 1px 18px rgba(0,0,0,.35);max-width:31em;margin:0 auto 22px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}.hero .cta{justify-content:center}
+.pill.light{background:#f7f1e6;color:var(--ink)}
+.facts{position:absolute;left:0;right:0;bottom:var(--fb);z-index:3}
+.facts .row{height:var(--fh);align-items:center}
+.facts .row{display:flex;justify-content:center}
+.fact{padding:0 48px;border-left:1px solid rgba(255,255,255,.3);text-align:center}.fact:first-child{border-left:0}
+.fact b{display:block;font-weight:500;font-size:17px;line-height:1.3;color:#f5efe4}
+.fact span{font-size:14px;color:rgba(245,239,228,.58)}
+.hero .copy>*{animation:rise 1s cubic-bezier(.2,.7,.2,1) both}.hero .copy>*:nth-child(2){animation-delay:.15s}
+.facts{animation:rise 1s .3s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@media(max-width:860px){
+ .hero{height:auto;min-height:0}.hero{background:#283236}.hero .bg{bottom:auto;height:520px;background-position:66% 100%}.hero::after{background:linear-gradient(180deg,rgba(40,50,54,0) 0,rgba(40,50,54,0) 300px,rgba(40,50,54,.85) 500px,#283236 540px)}
+ .hero .copy{padding:400px 20px 0}
+ .hero .bot{padding-top:22px}.facts .row{height:auto}
+ .hero h1{font-size:34px}
+ .facts{position:relative;bottom:auto;padding:26px 20px 34px}.facts .row{flex-direction:column;gap:14px}.fact{border:0;padding:0}
+ .nav{padding:12px 0;background:rgba(251,249,245,.92);backdrop-filter:blur(10px)}.nav .pill{padding:10px 14px;font-size:13px}
+}
+/* reveal */
+[data-r]{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*90ms)}
+[data-r].in{opacity:1;transform:none}
+/* statement (Neko) */
+.statement{padding:clamp(80px,10vw,130px) 0 clamp(30px,4vw,50px);background:linear-gradient(180deg,var(--bg),#f7efdc)}
+.statement .wrap{max-width:1040px;text-align:center}
+.statement h2.sec{font-size:22px;color:var(--mute);margin:0 0 30px}
+.statement h3.sub{font-family:"IBM Plex Sans",sans-serif;font-size:16px;font-weight:600;letter-spacing:0;margin:0 0 10px}
+
+.big{font-family:Newsreader,Georgia,serif;font-size:clamp(30px,3.5vw,50px);line-height:1.14;letter-spacing:-.02em;margin:0 auto 54px;max-width:20em;text-wrap:balance}
+.big span{color:#cbc4b3;transition:color .4s}.big span.on{color:var(--ink)}
+.statement p.more{max-width:38em;color:#3c413f;margin:0 auto 32px}
+/* results: text left, chart right (Welbeck clarity + sticky draw) */
+.results{background:#f7efdc;position:relative}
+.results .track{height:165vh;position:relative}
+.results .stick{position:sticky;top:0;height:100vh;display:flex;align-items:center;padding-top:50px}
+.results .grid{display:grid;grid-template-columns:.78fr 1.42fr;gap:72px;align-items:center;width:100%}
+.rtext .label{margin-bottom:24px}
+.rtext h2{font-size:clamp(36px,4vw,58px);line-height:1.03;margin-bottom:22px}
+.rtext p{color:#3c413f;margin:0 0 16px;max-width:30em}
+.rtext p.cav{font-size:14px;color:var(--mute);border-left:2px solid var(--bronze);padding-left:14px;margin-bottom:26px}
+.kmfig{margin:0}
+.km[hidden],.kmfig small[hidden]{display:none}
+.tabs{display:inline-flex;gap:4px;padding:3px;border:1px solid rgba(35,39,42,.16);border-radius:999px;letter-spacing:0;text-transform:none;margin-top:-6px}
+.tabs button{font:500 12.5px "IBM Plex Sans",sans-serif;color:var(--mute);background:none;border:0;border-radius:999px;padding:6px 12px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--ink);color:#fff}
+.kmfig.replay .tjs-km__khan,.kmfig.replay .tjs-km__others{animation:draw 1.6s cubic-bezier(.4,0,.2,1) both}
+.kmfig.replay .tjs-km__khan{animation-delay:.25s}
+.kmfig.replay .tjs-km__band,.kmfig.replay .karea,.kmfig.replay .ends{animation:fadein .6s 1.4s both}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes fadein{from{opacity:0}}
+.yl{display:flex;justify-content:space-between;gap:20px;font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--mute);padding-bottom:12px;margin-bottom:8px;border-bottom:1px solid rgba(35,39,42,.16)}
+.km{width:100%;height:auto;display:block;font-family:"IBM Plex Sans",sans-serif;overflow:visible}
+.km .tjs-km__grid{stroke:rgba(35,39,42,.14);stroke-dasharray:2 5}.km .tjs-km__base{stroke:rgba(35,39,42,.4)}
+.km .tjs-km__tick{fill:#8a8374;font-size:11.5px}.km .tjs-km__axis{fill:#8a8374;font-size:11.5px;letter-spacing:.04em}
+.km text[transform]{display:none}
+.km .tjs-km__band{fill:#8b7847;opacity:calc(var(--band,1)*.13);transition:opacity .4s}
+.km .karea{fill:url(#kg);opacity:var(--band,1);transition:opacity .4s}
+.km .tjs-km__khan{fill:none;stroke:#8b7847;stroke-width:3;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:1 2;stroke-dashoffset:var(--dk,0)}
+.km .tjs-km__others{fill:none;stroke:#3a3f41;stroke-opacity:.6;stroke-width:1.6;stroke-linecap:round;stroke-dasharray:1 2;stroke-dashoffset:var(--do,0)}
+.km .ends{opacity:var(--lab,1);transition:opacity .4s}
+.km .ends text{font-size:11.5px;font-weight:500}
+.km .pill-k text{fill:#fff}.km .pill-o text{fill:#3c413f}
+.km .ring{fill:none;stroke:#8b7847;stroke-width:1.4;animation:ring 2.4s ease-out infinite}
+@keyframes ring{0%{transform:scale(.5);opacity:.9}100%{transform:scale(2.2);opacity:0}}
+.mleg{display:none}
+.kmfig small{display:block;font-size:11.5px;line-height:1.55;color:var(--soft);margin-top:16px;padding-top:12px;border-top:1px solid rgba(35,39,42,.1)}
+@media(max-width:1100px){.results .track{height:auto}.results .stick{position:static;height:auto;padding:90px 0}.results .grid{grid-template-columns:1fr;gap:36px}}
+@media(max-width:700px){
+ .yl{flex-direction:column;gap:12px}
+ .km .tjs-km__tick{font-size:21px}.km .tjs-km__axis{font-size:19px}.km .tjs-km__khan{stroke-width:4}.km .tjs-km__others{stroke-width:2.2}
+ .km text.tjs-km__tick[text-anchor="middle"]{transform:translateY(9px)}.km text.tjs-km__axis{transform:translateY(18px)}
+ .km .pill-k,.km .pill-o{display:none}
+ .mleg{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12.5px;color:var(--mute);margin-top:22px}
+ .mleg i{display:inline-block;width:16px;height:3px;border-radius:2px;vertical-align:middle;margin-right:7px}.mleg .k{background:#8b7847}.mleg .o{background:#6c706c}.mleg .b{height:9px;width:12px;background:rgba(139,120,71,.2)}
+}
+.static .results .track{height:auto}.static .results .stick{position:static;height:auto;padding:110px 0}@media(min-width:861px){.static .hero{height:900px}}
+/* profile (C. Hoare heritage field) */
+.profile{display:grid;grid-template-columns:1fr 1fr;min-height:820px;background:var(--heritage);color:#efe9de}
+.profile .txt{padding:clamp(48px,7vw,110px);display:flex;flex-direction:column;justify-content:center}
+.profile .kicker{font-size:14px;letter-spacing:.02em;color:#c9b27a;margin:0 0 22px}
+.profile h2{font-size:clamp(36px,3.8vw,56px);line-height:1.04;margin-bottom:30px}
+.profile p{margin:0 0 16px;color:rgba(239,233,222,.82);max-width:33em}
+.stat{display:flex;align-items:baseline;gap:16px;margin:16px 0 34px;padding-top:24px;border-top:1px solid rgba(201,178,122,.35)}
+.stat b{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:80px;line-height:.9;color:#e7d6a8;letter-spacing:-.03em}
+.stat span{font-size:14px;color:rgba(239,233,222,.7);max-width:14em}
+.profile .links2{display:flex;gap:26px;flex-wrap:wrap}.profile .links2 a{color:#efe9de}
+.profile .pic{position:relative;overflow:hidden}
+.profile .pic div{position:absolute;inset:0;background:url(img/riaz.jpg) 50% 22%/cover no-repeat}
+@media(max-width:860px){.profile{grid-template-columns:1fr}.profile .pic{min-height:520px;order:-1}}
+/* team (Aman editorial) */
+.team{padding:clamp(80px,9vw,120px) 0}
+.team .frame{border-radius:8px;overflow:hidden;aspect-ratio:16/7.2}
+.team .frame img{width:100%;height:100%;object-fit:cover;object-position:50% 35%;}
+.team .cap{display:grid;grid-template-columns:1fr 1.3fr;gap:40px;margin-top:30px}
+.team .tag{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:0 0 10px}
+.team h2{font-size:clamp(32px,3.4vw,48px);line-height:1.05}
+.team p{margin:0 0 14px;color:#3c413f;font-size:16px}
+@media(max-width:860px){.team .cap{grid-template-columns:1fr;gap:10px}.team .frame{aspect-ratio:4/3}}
+/* patient pathway: pinned journey dial */
+.path{background:#efe7d6}
+.ptrack{height:300vh;position:relative}
+.pstick{position:sticky;top:0;height:100vh;display:flex;align-items:center;padding:clamp(112px,15vh,140px) 0 clamp(24px,4vh,48px)}
+.pgrid{display:grid;grid-template-columns:.85fr 1.25fr;gap:40px;align-items:center;width:100%}
+.pleft h2{font-size:clamp(34px,3.3vw,54px);line-height:1.04;margin-bottom:16px}
+.pint{margin:0 0 22px;color:#3c413f;max-width:30em;font-size:16px}
+.plist{list-style:none;margin:0;padding:0;border-top:1px solid rgba(35,39,42,.14)}
+.plist li{display:flex;gap:16px;align-items:baseline;padding:clamp(6px,1vh,10px) 0;border-bottom:1px solid rgba(35,39,42,.08);font-size:15px;color:#9a9488;transition:color .35s}
+.plist li span{font-family:Newsreader,Georgia,serif;font-size:14px;width:22px;flex:none}
+.plist li.done{color:#5d625f}
+.plist li.on{color:var(--ink);font-weight:500}.plist li.on span{color:var(--bronze)}
+.dialwrap{position:relative;width:min(100%,calc(100vh - 220px),560px);aspect-ratio:1;margin:0 auto}
+.dial{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.dtrack{fill:none;stroke:rgba(35,39,42,.12);stroke-width:1}
+.dprog{fill:none;stroke:var(--bronze);stroke-width:2;stroke-linecap:round;stroke-dasharray:1 2;stroke-dashoffset:calc(1 - var(--pp));transition:stroke-dashoffset .15s linear}
+.dn circle{fill:#efe7d6;stroke:rgba(35,39,42,.28);stroke-width:1;transition:fill .3s,stroke .3s,r .3s}
+.dn.done circle{fill:var(--bronze);stroke:var(--bronze)}
+.dn.on circle{fill:var(--bronze);stroke:var(--bronze);r:7}
+.stages{position:absolute;inset:20%;display:grid;place-items:center;text-align:center}
+.stage{grid-area:1/1;opacity:0;transform:translateY(16px);transition:opacity .45s,transform .45s;pointer-events:none}
+.stage.on{opacity:1;transform:none}
+.sph{display:none;font-size:13px;font-weight:500;color:var(--bronze);margin-bottom:6px}
+.snum{display:block;font-family:Newsreader,Georgia,serif;font-weight:400;font-size:clamp(54px,5.2vw,88px);line-height:1;color:var(--ink);letter-spacing:-.03em;margin-bottom:10px}
+.stage h3{font-size:clamp(18px,1.55vw,24px);line-height:1.15}
+.stage p{margin:8px auto 0;font-size:13px;color:var(--mute);max-width:18em}
+@media(max-width:960px){
+ .ptrack{height:auto}.pstick{position:static;height:auto;padding:90px 0}
+ .pgrid{grid-template-columns:1fr;gap:20px}.pright{display:none}
+ .plist li{color:var(--ink);font-size:16px;padding:14px 0}.plist li span{color:var(--bronze)}
+}
+.static .ptrack{height:auto}.static .pstick{position:static;height:auto;padding:110px 0}
+/* knee band (Lanserhof) */
+.kneeband{position:relative;min-height:min(92vh,860px);display:grid;place-items:center;text-align:center;color:#fff;overflow:hidden}
+.kneeband .bg{position:absolute;inset:-12% 0;background:url(img/coast.jpg) 50% 50%/cover no-repeat;transform:translateY(var(--ky,0px)) scale(var(--ks,1));will-change:transform}
+.kneeband::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 70% at center,rgba(20,26,29,.68),rgba(20,26,29,.3) 100%)}
+.kneeband .kin{position:relative;z-index:2;max-width:820px;padding:90px 24px}
+.kneeband h2{font-weight:400;line-height:1.02;margin-bottom:30px}
+.kneeband h2 em{display:block;font-family:Newsreader,Georgia,serif;font-style:italic;font-size:clamp(30px,3vw,46px);letter-spacing:-.01em;margin-bottom:8px;color:rgba(255,255,255,.88)}
+.kneeband h2 span{display:block;font-family:Newsreader,Georgia,serif;font-size:clamp(48px,5.6vw,92px);letter-spacing:-.025em;line-height:.98}
+.kneeband p{margin:0 auto 14px;max-width:34em;color:rgba(255,255,255,.9)}
+.kneeband .cta{justify-content:center;margin-top:30px}
+/* next steps (Fortius + Neko list) */
+.steps{padding:clamp(90px,10vw,130px) 0 clamp(90px,10vw,130px)}
+.steps .head{margin-bottom:40px}
+.steps h2{font-size:clamp(36px,4.2vw,60px);line-height:1.02}
+.steps ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.steps li a{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 4px;border-bottom:1px solid var(--line);text-decoration:none;font-family:Newsreader,Georgia,serif;font-size:clamp(22px,2.3vw,32px);letter-spacing:-.01em;transition:padding .3s,color .3s}
+.steps li a .go{flex:none;display:grid;place-items:center;color:var(--soft);transition:color .3s,transform .3s}
+.steps li a:hover{padding-left:16px;color:var(--bronze)}
+.steps li a:hover .go{color:var(--bronze);transform:translateX(4px)}
+/* marquee */
+.marq{overflow:hidden;padding:40px 0 40px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.marq .belt{display:flex;gap:64px;width:max-content;animation:belt 40s linear infinite;color:#7b7f7b;font-family:Newsreader,Georgia,serif;font-size:24px;white-space:nowrap}
+@keyframes belt{to{transform:translateX(-50%)}}
+/* closing (Neko) */
+.close{background:linear-gradient(180deg,var(--bg) 0%,#f4e9d2 40%,#efdfbf 100%);padding:clamp(60px,7vw,100px) 0 110px}
+.close .eyebrow{text-align:center;text-transform:uppercase;letter-spacing:.08em;font-size:12px;color:var(--mute);margin:0 0 18px}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.close h2{font-size:clamp(40px,5vw,68px);line-height:1.02;margin-bottom:30px}
+@media(max-width:860px){.cgrid{grid-template-columns:1fr;gap:20px}}
+.close p{max-width:34em;margin:0 0 14px;color:#3c413f}
+.close .cta{margin:0}
+.close address{font-style:normal;font-size:14px;color:var(--mute);margin-top:24px;padding-top:18px;border-top:1px solid rgba(35,39,42,.15)}
+footer{background:var(--night);color:#d9d5cc}
+.fcard{background:#efdfbf;color:var(--ink);border-radius:0 0 28px 28px;padding:10px 0 70px}
+.fgrid{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:30px;padding-top:56px;position:relative}.fgrid::before{content:"";position:absolute;top:0;left:40px;right:40px;height:1px;background:rgba(35,39,42,.35)}@media(max-width:700px){.fgrid::before{left:20px;right:20px}}
+.fgrid h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 16px;font-weight:500}
+.fgrid a{display:block;font-size:14px;text-decoration:none;margin-bottom:11px;opacity:.85}
+.fad p{font-size:14px;line-height:1.6;margin:0 0 12px}.fad a{display:inline;font-size:20px;font-family:Newsreader,Georgia,serif;opacity:1}
+.fbase{padding:56px 0 40px;text-align:center}.fbase img{height:56px;width:auto;margin:0 auto 34px}.fbase small{font-size:12.5px;opacity:.6}
+@media(max-width:900px){.fgrid{grid-template-columns:1fr 1fr}.fgrid>div:first-child{grid-column:1/-1}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}[data-r]{opacity:1;transform:none}.big span{color:var(--ink)}}
+
+/* 8 Dec trial (Zak): Newsreader Light as used in version C */
+h1,h2,h3,.big,.stat b,.kneeband h2 em,.kneeband h2 span,.steps li a,.drop a,.snum,.stage h3,.fad a{font-weight:300}
+h1,h2,.big,.kneeband h2 span{letter-spacing:-.035em}
+.hero h1{font-weight:400;letter-spacing:-.022em}
+.stage h3{font-weight:400}
+/* numbered section markers (from v2, Zak 8 Dec) */
+section p.idx{display:flex;align-items:center;gap:14px;font-size:12px;line-height:1.2;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);max-width:none;margin:0 0 28px}
+section p.idx b{font-weight:500;color:var(--bronze);letter-spacing:.06em}
+section p.idx::after{content:"";width:28px;height:1px;background:currentColor;opacity:.5}
+.statement .wrap.wide{max-width:1320px;text-align:left}@media(min-width:1700px){.statement .wrap.wide{max-width:1520px}}.statement .wrap.wide p.idx{margin-bottom:clamp(40px,5vw,64px)}.statement h2.sec{display:none}
+.profile p.idx{color:rgba(239,233,222,.6)}.profile p.idx b{color:#c9b27a}
+</style></head>
+<body>
+<div class="note away" id="note"><button type="button" aria-label="Hide this note" onclick="this.parentNode.remove()" style="float:right;margin:-2px -4px 0 10px;background:none;border:0;color:#e9e4da;font-size:16px;line-height:1;cursor:pointer">&times;</button>Design mockup for discussion. Uses the approved homepage wording and existing practice photography. Links are not live.</div>
+
+<header class="nav"><div class="wrap">
+ <a class="logo" href="#top"><img src="img/wordmark-dark.png" alt="The Joint Studio, Professor Riaz Khan" width="1400" height="295"></a>
+ <nav class="links" aria-label="Main"><a href="#knee">Knee replacement</a><a href="#" data-dead>Hip</a><a href="#" data-dead>Trauma</a><a href="#results">Our results</a><a href="#" data-dead>Research</a><a href="#about">About</a><a href="#" data-dead>Patient info</a></nav>
+ <button class="menu" type="button" aria-expanded="false" aria-controls="drop"><i></i>Menu</button>
+ <a class="pill phone" href="tel:+61893863933"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5.2 2.5 3.4 2.6c-.6.1-1 .6-.9 1.2.5 4.9 4.6 9 9.5 9.5.6.1 1.1-.3 1.2-.9l.1-1.8c0-.4-.2-.7-.6-.9l-2-.8c-.3-.1-.7 0-1 .2l-.8.9c-1.6-.7-2.9-2-3.6-3.6l.9-.8c.3-.3.4-.6.2-1l-.8-2c-.1-.3-.5-.5-.8-.5z"/></svg>(08) 9386 3933</a>
+</div>
+ <nav class="drop" id="drop" aria-label="Main, small screens"><a href="#knee">Knee replacement</a><a href="#" data-dead>Hip</a><a href="#" data-dead>Trauma</a><a href="#results">Our results</a><a href="#" data-dead>Research</a><a href="#about">About</a><a href="#" data-dead>Patient info</a><a href="#close">Request an appointment</a></nav>
+</header>
+
+<div class="hero-shell" id="top"><section class="hero" id="hero">
+ <div class="bg" role="img" aria-label="Open water swimmer at sunrise"></div>
+ <div class="copy">
+  <h1><span class="l">Confidence in your surgeon.</span> <span class="l">Confidence in your treatment decision.</span></h1>
+  <div class="bot">
+   <!-- lead removed 8 Dec (Zak): Clear advice on whether and when surgery is right for you, supported by clinical experience and results you can see for yourself. -->
+   <div class="cta"><a class="pill dark" href="#close">Request an appointment</a></div>
+  </div>
+ </div>
+ <div class="facts" aria-label="At a glance"><div class="row">
+  <div class="fact"><b>Knee and hip surgery</b><span>Professor Riaz Khan</span></div>
+  <div class="fact"><b>Consulting in Nedlands</b><span>Hollywood Medical Centre</span></div>
+  <div class="fact"><b>Operating in Perth</b><span>Hollywood Private and Bethesda</span></div>
+ </div></div>
+</section></div>
+
+<section class="statement"><div class="wrap wide"><p class="idx"><b>01</b>What to expect</p></div><div class="wrap">
+<h2 class="sec">What to expect from Professor Khan</h2>
+ <p class="big" id="big">Not everyone with joint pain needs surgery. Professor Khan recommends an operation when he believes it is in your interests.</p>
+ <h3 class="sub">Advice in your interests</h3>
+ <p class="more">If surgery is not the right step yet, Professor Khan will explain why and provide a written plan covering suitable treatment options and when to seek further advice, including if pain increases or begins to affect sleep, work or recreation. Our practice team will usually call you around three months later to see how you are going.</p>
+ <a class="ul" href="#close">Request an appointment</a>
+</div></section>
+
+<section class="profile" id="about">
+ <div class="txt">
+  <p class="idx"><b>02</b>Professor Riaz Khan</p><p class="kicker">BSc (Hons), MBBS, FRCS, FRACS, PhD</p>
+  <h2>Clinical experience and research-informed surgery</h2>
+  <p>Professor Riaz Khan is an orthopaedic surgeon with around 20 years of experience in knee and hip surgery in Perth. He trained at Guy's Hospital, London, and in orthopaedics at Cambridge, completed a fellowship in Perth and holds a PhD.</p>
+  <p>He is an Adjunct Professor at three Western Australian universities and has published more than 80 research papers, many assessing how hip and knee replacement is performed. His research informs how he plans and performs surgery, with the aim of improving joint function and recovery.</p>
+  <div class="links2"><a class="ul" href="#" data-dead>About Professor Khan</a><a class="ul" href="#" data-dead>Research</a></div>
+ </div>
+ <div class="pic" id="ppic"><div role="img" aria-label="Professor Riaz Khan at The Joint Studio"></div></div>
+</section>
+
+<section class="results" id="results"><div class="track" id="track"><div class="stick"><div class="wrap"><div class="grid">
+ <div class="rtext">
+  <p class="idx"><b>03</b>Our results</p><h2>Results you can see for yourself</h2>
+  <p>Professor Khan publishes his individual results from the Australian Orthopaedic Association National Joint Replacement Registry, so you can see how often his joint replacements have required revision surgery.</p>
+  <p class="cav">Joint replacement registry results measure revision rates. They do not directly measure pain relief, mobility or functional outcomes.</p>
+  <a class="ul" href="#" data-dead>View joint replacement results</a>
+ </div>
+ <figure class="kmfig">
+  <div class="yl"><span>Cumulative percent revision</span><span>Partial knee replacement (Oxford)</span></div>
+  <svg class="km" id="km26" viewBox="0 0 820 400" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Line chart, cumulative percent revision of Oxford partial knee replacement since 1 March 2016, Dr R Khan compared with other surgeons, 0 to 10 years."><defs><linearGradient id="kg26" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8b7847" stop-opacity=".34"/><stop offset="1" stop-color="#8b7847" stop-opacity="0"/></linearGradient></defs><line x1="62" x2="802" y1="350" y2="350" class="tjs-km__base"></line><text x="54" y="354" text-anchor="end" class="tjs-km__tick">0%</text><line x1="62" x2="802" y1="237.33333333333337" y2="237.33333333333337" class="tjs-km__grid"></line><text x="54" y="241.33333333333337" text-anchor="end" class="tjs-km__tick">4%</text><line x1="62" x2="802" y1="124.66666666666669" y2="124.66666666666669" class="tjs-km__grid"></line><text x="54" y="128.66666666666669" text-anchor="end" class="tjs-km__tick">8%</text><line x1="62" x2="802" y1="12" y2="12" class="tjs-km__grid"></line><text x="54" y="16" text-anchor="end" class="tjs-km__tick">12%</text><line x1="62" x2="62" y1="350" y2="354" class="tjs-km__base"></line><text x="62" y="367" text-anchor="middle" class="tjs-km__tick">0</text><line x1="136" x2="136" y1="350" y2="354" class="tjs-km__base"></line><text x="136" y="367" text-anchor="middle" class="tjs-km__tick">1</text><line x1="210" x2="210" y1="350" y2="354" class="tjs-km__base"></line><text x="210" y="367" text-anchor="middle" class="tjs-km__tick">2</text><line x1="284" x2="284" y1="350" y2="354" class="tjs-km__base"></line><text x="284" y="367" text-anchor="middle" class="tjs-km__tick">3</text><line x1="358" x2="358" y1="350" y2="354" class="tjs-km__base"></line><text x="358" y="367" text-anchor="middle" class="tjs-km__tick">4</text><line x1="432" x2="432" y1="350" y2="354" class="tjs-km__base"></line><text x="432" y="367" text-anchor="middle" class="tjs-km__tick">5</text><line x1="506" x2="506" y1="350" y2="354" class="tjs-km__base"></line><text x="506" y="367" text-anchor="middle" class="tjs-km__tick">6</text><line x1="580" x2="580" y1="350" y2="354" class="tjs-km__base"></line><text x="580" y="367" text-anchor="middle" class="tjs-km__tick">7</text><line x1="654" x2="654" y1="350" y2="354" class="tjs-km__base"></line><text x="654" y="367" text-anchor="middle" class="tjs-km__tick">8</text><line x1="728" x2="728" y1="350" y2="354" class="tjs-km__base"></line><text x="728" y="367" text-anchor="middle" class="tjs-km__tick">9</text><line x1="802" x2="802" y1="350" y2="354" class="tjs-km__base"></line><text x="802" y="367" text-anchor="middle" class="tjs-km__tick">10</text><text x="432" y="390" text-anchor="middle" class="tjs-km__axis">Years Since Primary Procedure</text><text x="0" y="0" text-anchor="middle" class="tjs-km__axis" transform="translate(14 181) rotate(-90)">Cumulative Percent Revision</text><path d="M69.4 257.3L70.7 257.3Q72.1 257.3 73.4 257.3L73.8 257.3Q74.7 257.3 75.7 257.3L75.7 257.3Q76.6 257.3 76.6 256.4L76.6 248.8Q76.6 245.8 79.6 245.8L99.5 245.8Q102.5 245.8 102.5 242.8L102.5 229.3Q102.5 226.3 105.5 226.3L125.5 226.3Q128.5 226.3 128.5 223.3L128.5 209.6Q128.5 206.6 131.5 206.6L167.6 206.6Q170.6 206.6 170.6 203.6L170.6 187.2Q170.6 184.9 172.8 184.9L172.8 184.9Q175.0 184.9 175.0 182.7L175.0 166.0Q175.0 163.0 178.0 163.0L252.6 163.0Q255.6 163.0 255.6 160.0L255.6 137.9L256.5 137.9L430.7 137.9Q433.7 137.9 433.7 134.9L433.7 109.4Q433.7 106.4 436.7 106.4L508.6 106.4Q511.6 106.4 511.6 103.4L511.6 80.3Q511.6 77.3 514.5 77.3L724.3 77.3Q727.3 77.3 727.3 80.3L727.3 272.4Q727.3 275.4 724.3 275.4L514.5 275.4Q511.6 275.4 511.6 278.4L511.6 285.9Q511.6 288.9 508.6 288.9L436.7 288.9Q433.7 288.9 433.7 291.9L433.7 298.0Q433.7 301.0 430.7 301.0L259.5 301.0Q256.5 301.0 256.5 304.0L256.5 311.4L255.6 311.4L178.0 311.4Q175.0 311.4 175.0 314.4L175.0 318.8Q175.0 321.0 172.8 321.0L172.8 321.0Q170.6 321.0 170.6 323.2L170.6 326.7Q170.6 329.7 167.6 329.7L131.5 329.7Q128.5 329.7 128.5 332.7L128.5 334.0Q128.5 337.0 125.5 337.0L105.5 337.0Q102.5 337.0 102.5 340.0L102.5 340.5Q102.5 343.5 99.5 343.5L76.6 343.5L76.6 344.1L75.3 344.1Q74.7 344.1 74.7 344.6L74.7 344.6Q74.7 345.2 74.2 345.2L72.1 345.2L72.1 346.1L69.4 346.1Z" class="tjs-km__band"></path><path d="M728.1 80.2L748.6 80.2Q750.6 80.2 750.6 78.2L750.6 78.2Q750.6 76.2 752.5 76.2L798.6 76.2Q801.6 76.2 801.6 79.2L801.6 121.4Q801.6 124.4 798.6 124.4L752.4 124.4Q750.6 124.4 750.6 126.2L750.6 126.2Q750.6 128.0 748.7 128.0L728.1 128.0Z" class="tjs-km__band"></path><path d="M62.0 350.0L63.1 348.8L64.9 346.5L66.7 344.2L68.5 341.3L70.3 338.6L72.1 336.3L73.8 333.4L75.6 331.4L77.5 329.3L79.2 327.3L81.0 325.5L82.8 323.5L84.6 322.0L86.4 321.2L88.2 319.7L90.0 318.8L91.7 317.4L93.5 315.6L95.4 313.3L97.2 312.4L98.9 311.5L100.7 309.8L102.5 308.3L104.3 306.9L106.1 306.0L107.9 305.1L109.7 304.0L111.4 302.2L113.2 301.3L115.1 299.9L116.8 299.0L118.6 298.1L120.4 297.0L122.2 296.1L124.0 295.5L125.8 295.5L127.6 294.6L129.3 293.8L131.1 292.6L133.0 291.7L134.7 290.8L136.5 289.7L138.3 288.5L140.1 287.4L141.9 286.2L143.7 283.6L145.5 282.7L147.2 282.1L149.0 281.5L150.8 280.4L152.7 280.4L154.4 280.1L156.2 278.9L158.0 277.4L159.8 276.9L161.6 276.6L163.4 276.0L165.2 274.8L166.9 273.9L168.7 272.5L170.6 271.0L172.3 270.2L174.1 269.6L175.9 268.7L177.7 267.8L179.5 267.5L181.3 266.4L183.1 265.5L184.8 265.2L186.6 264.0L188.4 263.5L190.2 262.9L192.0 262.0L193.8 261.7L195.6 261.1L197.3 260.3L199.2 259.4L201.0 258.8L202.7 257.9L204.5 257.9L206.3 257.1L208.2 256.5L209.9 254.7L211.7 253.8L213.5 253.0L215.3 252.4L217.1 252.4L218.9 251.8L220.7 250.9L222.4 250.3L224.2 250.1L226.1 249.8L227.8 249.2L229.6 248.3L231.4 247.1L233.2 246.6L234.9 246.0L236.8 245.4L238.6 244.5L240.3 244.2L242.1 243.9L243.9 243.4L245.7 242.8L247.5 242.2L249.3 241.6L251.1 240.7L252.8 240.2L254.7 239.3L256.5 238.1L258.2 237.5L260.0 236.9L261.8 236.4L263.6 236.1L265.4 235.5L267.2 235.2L269.0 234.3L270.8 233.7L272.5 233.4L274.4 232.9L276.2 232.6L277.9 231.7L279.7 231.4L281.5 231.4L283.3 231.1L285.1 230.8L286.9 230.8L288.7 230.8L290.4 230.5L292.3 229.7L294.1 229.7L295.8 229.4L297.6 228.5L299.4 227.6L301.2 226.7L303.0 226.2L304.8 225.6L306.6 225.0L308.3 224.1L310.1 223.5L312.0 223.3L313.7 222.7L315.5 222.7L317.3 222.7L319.1 222.7L320.9 221.5L322.7 220.6L324.5 220.3L326.3 219.8L328.0 219.5L329.9 219.5L331.7 219.2L333.4 218.9L335.2 218.3L337.0 217.7L338.8 216.8L340.6 216.8L342.4 216.8L344.2 216.5L345.9 216.3L347.8 216.3L349.6 216.3L351.3 216.3L353.1 216.3L354.9 216.3L356.7 216.0L358.5 215.1L360.3 214.2L362.1 213.9L363.8 213.6L365.6 213.6L367.5 213.1L369.2 212.5L371.0 212.5L372.8 211.9L374.6 211.3L376.4 210.7L378.2 210.1L380.0 209.6L381.8 209.3L383.5 209.3L385.4 209.0L387.2 208.4L388.9 207.5L390.7 206.6L392.5 205.5L394.3 204.6L396.1 204.0L397.9 203.7L399.7 203.4L401.4 203.1L403.2 202.9L405.1 202.3L406.8 201.4L408.6 201.4L410.4 201.4L412.2 201.1L414.0 200.8L415.8 200.5L417.6 199.9L419.3 199.1L421.1 198.8L423.0 198.5L424.7 198.2L426.5 198.2L428.3 198.2L430.1 197.0L431.9 196.2L433.7 194.7L435.5 192.9L437.3 192.7L439.0 191.5L440.8 190.9L442.7 190.6L444.4 190.0L446.2 190.0L448.0 190.0L449.8 190.0L451.6 190.0L453.4 190.0L455.2 189.7L456.9 189.2L458.7 188.6L460.6 187.4L462.3 187.1L464.1 186.0L465.9 185.1L467.7 184.8L469.5 184.5L471.3 184.2L473.1 184.2L474.8 183.9L476.6 183.0L478.4 182.5L480.2 182.5L482.0 182.5L483.8 182.2L485.6 181.9L487.4 181.6L489.2 181.6L491.0 181.6L492.8 181.3L494.5 181.0L496.3 180.4L498.2 180.1L499.9 179.5L501.7 179.3L503.5 178.4L505.3 178.1L507.1 177.5L508.9 176.6L510.7 176.0L512.4 175.2L514.2 174.6L516.0 174.3L517.8 174.0L519.6 174.0L521.4 174.0L523.2 173.7L524.9 173.1L526.8 172.3L528.6 171.1L530.3 170.5L532.1 169.9L533.9 169.6L535.7 169.6L537.5 169.1L539.3 168.5L541.1 168.2L542.9 167.9L544.7 166.7L546.5 165.6L548.3 164.7L550.0 162.9L551.8 160.6L553.6 159.4L555.4 158.3L557.2 155.9L559.0 154.5L560.8 151.9L562.5 151.3L564.4 151.0L566.2 150.1L567.9 148.9L569.7 147.5L571.5 147.2L573.3 146.9L575.1 146.3L576.9 146.3L578.7 146.3L580.4 145.2L582.3 143.7L584.1 142.0L585.8 141.4L587.6 141.1L589.4 140.2L591.2 139.9L593.0 139.0L594.8 138.8L596.6 137.9L598.4 137.3L600.1 135.5L602.0 134.7L603.8 134.4L605.5 134.4L607.3 133.8L609.1 133.5L610.9 133.5L612.7 133.5L614.5 133.5L616.3 133.5L618.0 133.5L619.9 133.2L621.7 132.3L623.4 131.2L625.2 129.7L627.0 129.1L628.8 128.6L630.6 127.4L632.4 126.8L634.2 125.9L635.9 125.3L637.7 125.1L639.6 124.8L641.3 124.2L643.1 124.2L644.9 123.6L646.7 122.4L648.5 121.3L650.3 120.4L652.1 120.1L653.9 120.1L655.6 120.1L657.5 120.1L659.3 120.1L661.0 120.1L662.8 118.9L664.6 118.4L666.4 117.2L668.2 117.2L670.0 115.7L671.8 114.6L673.5 114.3L675.3 114.3L677.2 114.3L678.9 114.3L680.7 114.3L682.5 114.3L684.3 114.3L686.1 114.3L687.9 114.3L689.7 114.3L691.4 113.4L693.2 112.5L695.1 112.5L696.8 112.5L698.6 112.5L700.4 112.5L702.2 112.5L704.0 112.5L705.8 112.5L707.6 112.5L709.4 112.5L711.1 112.5L712.9 112.5L714.8 111.4L716.5 110.2L718.3 108.7L720.1 107.9L721.9 106.7L723.7 106.4L725.5 105.5L727.3 105.5L729.0 105.5L730.8 105.5L732.7 105.5L734.4 105.5L736.2 105.5L738.0 105.5L739.8 105.5L741.6 105.5L743.4 105.5L745.2 105.5L746.9 105.5L748.7 103.8L750.6 103.5L752.3 101.7L754.1 101.7L755.9 101.7L757.7 101.7L759.5 101.7L761.3 101.7L763.1 101.7L764.9 101.7L766.6 101.7L768.4 101.7L770.3 101.7L772.0 101.7L773.8 101.7L775.6 101.7L777.4 101.7L779.2 101.7L781.0 101.7L782.8 101.7L784.5 101.7L786.3 101.7L788.2 101.7L789.9 101.7L791.7 101.7L793.5 101.7L795.3 101.7L797.0 101.7L798.9 101.7L800.7 101.7L801.6 101.7" class="tjs-km__others" pathLength="1"></path><path class="karea" style="fill:url(#kg26)" d="M62.0 350.0L67.0 350.0Q69.0 350.0 69.0 348.0L69.0 338.5Q69.0 336.5 71.0 336.5L73.9 336.5Q75.9 336.5 75.9 334.5L75.9 325.8Q75.9 323.8 77.9 323.8L100.0 323.8Q102.0 323.8 102.0 321.8L102.0 311.7Q102.0 309.7 104.0 309.7L125.6 309.7Q127.6 309.7 127.6 307.7L127.6 297.6Q127.6 295.6 129.6 295.6L168.0 295.6Q170.0 295.6 170.0 293.6L170.0 282.2Q170.0 280.4 171.9 280.4L171.9 280.4Q173.7 280.4 173.7 278.6L173.7 267.2Q173.7 265.2 175.7 265.2L254.0 265.2Q256.0 265.2 256.0 263.2L256.0 249.8Q256.0 247.8 258.0 247.8L430.8 247.8Q432.8 247.8 432.8 245.8L432.8 228.9Q432.8 226.9 434.8 226.9L508.7 226.9Q510.7 226.9 510.7 224.9L510.7 208.3Q510.7 206.3 512.7 206.3L728.0 206.3L728.0 206.3L728 350L62 350Z"/><path d="M62.0 350.0L67.0 350.0Q69.0 350.0 69.0 348.0L69.0 338.5Q69.0 336.5 71.0 336.5L73.9 336.5Q75.9 336.5 75.9 334.5L75.9 325.8Q75.9 323.8 77.9 323.8L100.0 323.8Q102.0 323.8 102.0 321.8L102.0 311.7Q102.0 309.7 104.0 309.7L125.6 309.7Q127.6 309.7 127.6 307.7L127.6 297.6Q127.6 295.6 129.6 295.6L168.0 295.6Q170.0 295.6 170.0 293.6L170.0 282.2Q170.0 280.4 171.9 280.4L171.9 280.4Q173.7 280.4 173.7 278.6L173.7 267.2Q173.7 265.2 175.7 265.2L254.0 265.2Q256.0 265.2 256.0 263.2L256.0 249.8Q256.0 247.8 258.0 247.8L430.8 247.8Q432.8 247.8 432.8 245.8L432.8 228.9Q432.8 226.9 434.8 226.9L508.7 226.9Q510.7 226.9 510.7 224.9L510.7 208.3Q510.7 206.3 512.7 206.3L728.0 206.3L728.0 206.3" class="tjs-km__khan" pathLength="1"></path><g class="ends"><circle cx="728" cy="206.3" r="4.2" fill="#8b7847" stroke="#f7efdc" stroke-width="2"/><circle cx="801.6" cy="101.7" r="3.2" fill="#6c706c" stroke="#f7efdc" stroke-width="1.5"/>
+<g class="pill-k"><rect x="737" y="199" width="74" height="23" rx="11.5" fill="#8b7847"/><text x="774" y="214.5" text-anchor="middle">Dr R Khan</text></g>
+<g class="pill-o"><rect x="708" y="66" width="98" height="23" rx="11.5" fill="#fffdf9" stroke="rgba(35,39,42,.18)"/><text x="757" y="81.5" text-anchor="middle">Other surgeons</text></g></g></svg>
+  <div class="mleg"><span><i class="k"></i>Dr R Khan</span><span><i class="o"></i>Other surgeons</span><span><i class="b"></i>95% confidence interval</span></div>
+  <small data-fig="26">Cumulative percent revision of Oxford primary unicompartmental (partial) knee replacement performed since 1 March 2016 (all diagnoses): Professor Khan compared with other surgeons. Shaded area: 95% confidence interval. Hazard ratio (HR) adjusted for age and sex, Dr R Khan vs other surgeons, entire period: HR 0.61 (95% CI 0.32 to 1.18), p = 0.143. Source: AOANJRR surgeon report, 2026. Figure 26.</small>
+ </figure>
+</div></div></div></div></section>
+
+<section class="team"><div class="wrap">
+ <p class="idx"><b>04</b>The team</p>
+ <div class="frame"><img id="timg" src="img/team.jpg" alt="Professor Khan with members of the practice team at The Joint Studio"></div>
+ <div class="cap">
+  <div><h2>A dedicated specialist team</h2></div>
+  <div><p>Professor Khan works with a regular specialist team throughout your surgical care. He reviews his patients every day they are in hospital, including weekends. A specialist physician assesses your general health before surgery and manages medical issues in hospital. Your anaesthetist oversees your anaesthetic and pain relief after surgery, supported by a regular theatre team. Our team includes a dedicated anaesthetic nurse who works closely with your anaesthetist and supports your care throughout your surgical journey.</p><p>The team works together so that your surgical care, medical needs and pain management are addressed by the appropriate specialist.</p><a class="ul" href="#" data-dead>Meet the team</a></div>
+ </div>
+</div></section>
+
+<section class="path" id="pathway"><div class="ptrack" id="ptrack"><div class="pstick"><div class="wrap pgrid">
+ <div class="pleft">
+  <p class="idx"><b>05</b>Your pathway</p><h2>Your joint replacement pathway</h2>
+  <p class="pint">From your initial consultation, the team at The Joint Studio will collaborate with you to work towards your health goals and support you through each stage of the process: before, during and after your surgery.</p>
+  <ol class="plist" id="plist"><li data-i="0" class="on"><span>01</span>First consultation with Professor Khan</li><li data-i="1"><span>02</span>Complete your preoperative tasks</li><li data-i="2"><span>03</span>Admission to hospital on the day of surgery</li><li data-i="3"><span>04</span>Surgery</li><li data-i="4"><span>05</span>Orthopaedic ward, 2 to 5 days</li><li data-i="5"><span>06</span>Discharge from hospital</li><li data-i="6"><span>07</span>Wound review at 2 weeks</li><li data-i="7"><span>08</span>Review with Professor Khan at 6 to 7 weeks</li></ol>
+ </div>
+ <div class="pright">
+  <div class="dialwrap" id="dialwrap" style="--pp:.0625"><svg class="dial" viewBox="44 44 432 432" aria-hidden="true">
+<circle class="dtrack" cx="260" cy="260" r="200"/>
+<circle class="dprog" cx="260" cy="260" r="200" pathLength="1" transform="rotate(-90 260 260)"/>
+<g class="dn on" data-i="0"><circle cx="336.5" cy="75.2" r="5"/></g><g class="dn" data-i="1"><circle cx="444.8" cy="183.5" r="5"/></g><g class="dn" data-i="2"><circle cx="444.8" cy="336.5" r="5"/></g><g class="dn" data-i="3"><circle cx="336.5" cy="444.8" r="5"/></g><g class="dn" data-i="4"><circle cx="183.5" cy="444.8" r="5"/></g><g class="dn" data-i="5"><circle cx="75.2" cy="336.5" r="5"/></g><g class="dn" data-i="6"><circle cx="75.2" cy="183.5" r="5"/></g><g class="dn" data-i="7"><circle cx="183.5" cy="75.2" r="5"/></g>
+</svg>
+   <div class="stages"><div class="stage on" data-i="0"><span class="sph">Before surgery</span><b class="snum">01</b><h3>First consultation with Professor Khan</h3><!-- sub removed 8 Dec (Zak, consistency): Alongside: a preoperative review with our specialist physician --></div><div class="stage" data-i="1"><span class="sph">Before surgery</span><b class="snum">02</b><h3>Complete your preoperative tasks</h3></div><div class="stage" data-i="2"><span class="sph">In hospital</span><b class="snum">03</b><h3>Admission to hospital on the day of surgery</h3></div><div class="stage" data-i="3"><span class="sph">In hospital</span><b class="snum">04</b><h3>Surgery</h3></div><div class="stage" data-i="4"><span class="sph">In hospital</span><b class="snum">05</b><h3>Orthopaedic ward, 2 to 5 days</h3><!-- sub removed 8 Dec (Zak, consistency): Some patients spend time on the rehab ward --></div><div class="stage" data-i="5"><span class="sph">After you go home</span><b class="snum">06</b><h3>Discharge from hospital</h3></div><div class="stage" data-i="6"><span class="sph">After you go home</span><b class="snum">07</b><h3>Wound review at 2 weeks</h3><!-- sub removed 8 Dec (Zak, consistency): At The Joint Studio or with your GP --></div><div class="stage" data-i="7"><span class="sph">After you go home</span><b class="snum">08</b><h3>Review with Professor Khan at 6 to 7 weeks</h3></div></div>
+  </div>
+ </div>
+</div></div></div></section>
+
+<section class="kneeband" id="knee"><div class="bg" id="kbg" role="img" aria-label="Western Australian coastline from above"></div>
+ <div class="kin">
+  <h2><em>Is knee pain</em><span>limiting your life?</span></h2>
+  <p>Persistent knee pain can affect your mobility, independence and enjoyment of everyday activities.</p>
+  <p>Professor Khan provides specialist assessment, non-surgical treatment plans and total and partial knee replacement.</p>
+  <div class="cta"><a class="pill light" href="#" data-dead>Explore knee replacement</a></div>
+ </div>
+</section>
+
+<section class="steps" id="steps"><div class="wrap">
+ <div class="head"><p class="idx"><b>06</b>Treatments</p><h2>Conditions and treatments</h2></div>
+ <ul>
+  <li><a href="#" data-dead>Knee replacement<span class="go"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a></li>
+  <li><a href="#" data-dead>Knee arthritis<span class="go"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a></li>
+  <li><a href="#" data-dead>Hip arthritis and hip replacement<span class="go"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a></li>
+  <li><a href="#" data-dead>Knee ligament and cartilage injuries, including ACL reconstruction<span class="go"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a></li>
+  <li><a href="#" data-dead>Orthopaedic trauma<span class="go"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a></li>
+ </ul>
+</div></section>
+
+<section class="close" id="close"><div class="wrap cgrid">
+ <div><h2>Request an appointment</h2><div class="cta"><a class="pill dark" href="#close">Request an appointment</a><a class="pill ghost" href="#close">Call (08) 9386 3933</a></div></div>
+ <div><p>You are welcome to contact our practice team or request an appointment online before you have a referral. We can explain appointment availability, fees and what to bring.</p><p>A GP referral is needed before we can book your consultation. Ask your GP to refer you to Professor Riaz Khan by name.</p><address>The Joint Studio, Ground floor, Suite 1, Hollywood Medical Centre, 85 Monash Avenue (Gate 5), Nedlands WA 6009</address></div>
+</div></section>
+
+<footer>
+ <div class="fcard"><div class="wrap fgrid">
+  <div class="fad"><p>The Joint Studio<br>Ground floor, Suite 1, Hollywood Medical Centre<br>85 Monash Avenue (Gate 5), Nedlands WA 6009</p><p><a href="#" data-dead>(08) 9386 3933</a></p></div>
+  <div><h4>Treatments</h4><a href="#" data-dead>Knee replacement</a><a href="#" data-dead>Knee arthritis</a><a href="#" data-dead>Hip</a><a href="#" data-dead>Soft tissue</a><a href="#" data-dead>Trauma</a></div>
+  <div><h4>Professor Khan</h4><a href="#" data-dead>Profile</a><a href="#" data-dead>Our results</a><a href="#" data-dead>Research</a><a href="#" data-dead>The team</a></div>
+  <div><h4>Patients</h4><a href="#" data-dead>Request an appointment</a><a href="#" data-dead>Fees and billing</a><a href="#" data-dead>FAQs</a><a href="#" data-dead>Patient pathway</a></div>
+  <div><h4>Practice</h4><a href="#" data-dead>Contact</a><a href="#" data-dead>Privacy policy</a></div>
+ </div></div>
+ <div class="fbase"><img src="img/wordmark-light.png" alt="The Joint Studio, Professor Riaz Khan"></div>
+</footer>
+
+<script>
+{
+ document.addEventListener('click',e=>{const a=e.target.closest('[data-dead]');if(a)e.preventDefault()});
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches||location.hash==='#static';
+ if(reduce)document.documentElement.classList.add('static');
+ const $=id=>document.getElementById(id);
+ // reveal on enter
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+ document.querySelectorAll('[data-r]').forEach(el=>reduce?el.classList.add('in'):io.observe(el));
+ // word reveal
+ const big=$('big');big.innerHTML=big.textContent.split(' ').map(w=>'<span>'+w+'</span> ').join('');
+ const words=[...big.querySelectorAll('span')];
+ const shell=document.querySelector('.hero-shell'),hero=$('hero'),hbg=hero.querySelector('.bg'),kfig=document.querySelector('.kmfig'),ptrack=$('ptrack'),dialwrap=$('dialwrap'),dnodes=[...document.querySelectorAll('.dn')],pstages=[...document.querySelectorAll('.stage')],plis=[...document.querySelectorAll('#plist li')],track=$('track'),kbg=$('kbg');
+ const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
+ const nav=document.querySelector('.nav'),mb=nav.querySelector('.menu');
+ mb.addEventListener('click',()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+ nav.querySelectorAll('.drop a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');mb.setAttribute('aria-expanded',false)}));
+ let cpNow=0;
+ kfig.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
+  const t=b.dataset.t;
+  kfig.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));
+  kfig.querySelectorAll('.km').forEach(k=>k.toggleAttribute('hidden',k.id!=='km'+t));
+  kfig.querySelectorAll('small[data-fig]').forEach(c=>c.hidden=c.dataset.fig!==t);
+  if(!reduce&&cpNow>0.9){kfig.classList.remove('replay');void kfig.offsetWidth;kfig.classList.add('replay')}
+ }));
+ let pk=-1;
+ function tick(){
+  const vh=innerHeight,y=scrollY,wide=innerWidth>860;
+  nav.classList.toggle('solid',y>40);const nt=document.getElementById('note');if(nt)nt.classList.toggle('away',y<innerHeight*0.6);
+  // words
+  const r=big.getBoundingClientRect();const p=clamp((vh*0.9-r.top)/(r.height+vh*0.25));
+  const n=reduce?words.length:Math.ceil(p*words.length);words.forEach((w,i)=>w.classList.toggle('on',i<n));
+  if(reduce)return;
+  // hero shrink and settle
+  if(wide){const k=clamp(y/520);shell.style.padding=(k*20)+'px '+(k*20)+'px 0';hero.style.borderRadius=(k*10)+'px'}
+  hbg.style.transform='scale('+(1.08-0.08*clamp(y/700))+') translateY('+(y*0.12)+'px)';
+  // chart draw
+  const tr=track.getBoundingClientRect();
+  const cp=innerWidth>1100?clamp((-tr.top+vh*0.1)/(tr.height-vh*0.9)):clamp((vh*0.85-kfig.getBoundingClientRect().top)/(vh*0.6));
+  cpNow=cp;kfig.style.setProperty('--do',(1-clamp(cp*1.6)).toFixed(3));
+  kfig.style.setProperty('--dk',(1-clamp((cp-0.15)*1.5)).toFixed(3));
+  kfig.style.setProperty('--band',clamp((cp-0.55)*3).toFixed(2));kfig.style.setProperty('--lab',clamp((cp-0.75)*5).toFixed(2));
+  // pathway dial
+  if(innerWidth>960){
+   const pr=ptrack.getBoundingClientRect(),pp=clamp(-pr.top/(pr.height-vh)*1.1);
+   const k=Math.min(7,Math.floor(pp*8));
+   dialwrap.style.setProperty('--pp',Math.min(1,(pp*8+0.5)/8).toFixed(3));
+   if(k!==pk){pk=k;
+    dnodes.forEach((n,i)=>{n.classList.toggle('on',i===k);n.classList.toggle('done',i<k)});
+    pstages.forEach((n,i)=>n.classList.toggle('on',i===k));
+    plis.forEach((n,i)=>{n.classList.toggle('on',i===k);n.classList.toggle('done',i<k)});
+   }
+  }
+  // coast parallax
+  const kb=kbg.parentElement.getBoundingClientRect();kbg.style.setProperty('--ky',(((kb.top+kb.height/2)-vh/2)*-0.18).toFixed(1)+'px');kbg.style.setProperty('--ks',(1.16-0.16*clamp((vh-kb.top)/(vh+kb.height*0.5))).toFixed(3));
+ }
+ let raf=0;const on=()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;tick()})};
+ addEventListener('scroll',on,{passive:true});addEventListener('resize',on);tick();
+}
+</script>
+</body></html>
